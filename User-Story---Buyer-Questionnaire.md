@@ -1,6 +1,6 @@
-**# User Story**
+# **User Story**
 
-**## Landing --> sign up**
+## **Landing --> sign up**
 
 -	Once my profile is created I want to be directed to my dashboard
 -	Once at my dashboard I want to see items that are of interest to me
