@@ -1,1 +1,0 @@
-![](https://photos.app.goo.gl/EpPxYmFMcKPih8iw2)
